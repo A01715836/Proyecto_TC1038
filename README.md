@@ -1,4 +1,4 @@
-# Características del royecto_TC1038
+# Características del proyecto_TC1038
 
 ##¿Qué es?
 El programa trata sobre una calculadora para estudiantes y profesores, donde evalúa tu desempeño, tu promedio ,un reporte general sobre las calificaciones añadidas, guardar las calificaciones en un archivo txt y un filtro que arroja los estudiantes aprobados 
